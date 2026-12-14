@@ -17,6 +17,7 @@
 | [0041-first-missing-positive](https://github.com/TanuDubey-13/leetcode-solutions/tree/master/0041-first-missing-positive) |
 | [0048-rotate-image](https://github.com/TanuDubey-13/leetcode-solutions/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/TanuDubey-13/leetcode-solutions/tree/master/0049-group-anagrams) |
+| [0066-plus-one](https://github.com/TanuDubey-13/leetcode-solutions/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/TanuDubey-13/leetcode-solutions/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/TanuDubey-13/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/TanuDubey-13/leetcode-solutions/tree/master/0081-search-in-rotated-sorted-array-ii) |
@@ -262,6 +263,7 @@
 | [0009-palindrome-number](https://github.com/TanuDubey-13/leetcode-solutions/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/TanuDubey-13/leetcode-solutions/tree/master/0048-rotate-image) |
 | [0062-unique-paths](https://github.com/TanuDubey-13/leetcode-solutions/tree/master/0062-unique-paths) |
+| [0066-plus-one](https://github.com/TanuDubey-13/leetcode-solutions/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/TanuDubey-13/leetcode-solutions/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/TanuDubey-13/leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0171-excel-sheet-column-number](https://github.com/TanuDubey-13/leetcode-solutions/tree/master/0171-excel-sheet-column-number) |
